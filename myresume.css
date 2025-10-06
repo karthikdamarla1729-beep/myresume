@@ -1,0 +1,57 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  
+  background: white;
+  display: flex;             
+  justify-content: center;
+  padding: 20px 0;           
+}
+
+
+.resume {
+    width: 210mm;
+    min-height: 297mm;
+    background: white;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    line-height: 1.5;
+    display: flex;
+}
+
+.contact {
+    width: 200px;
+    background-color: rgba(0, 73, 151, 0.884);
+    color: white;
+    padding: 20px;
+    
+    
+}
+
+.main {
+    flex-grow: 1;
+    padding: 20px;
+    
+}
+.main h1,
+.main h3,
+.main h4,
+.main h5,
+.main h6 {
+  margin-top: 1px; 
+  margin-bottom: 1px; 
+}
+.main h3{
+  margin-top: 20px;
+  margin-bottom: 1px;
+}
+
+
+.lang{
+  font-size: 14px;
+}
+.skills{
+  font-size: 14px;
+}
+
+.thinner{
+  font-weight: 100;
+}
